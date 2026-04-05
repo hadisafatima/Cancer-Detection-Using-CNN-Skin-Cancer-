@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aetheris Clinical - Confidence Score</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface": "#2d3435",
+              "on-secondary-fixed": "#33414a",
+              "primary-fixed": "#d1e4ff",
+              "outline": "#757c7d",
+              "secondary-dim": "#47555e",
+              "on-primary-fixed": "#004171",
+              "tertiary-fixed-dim": "#ccd0ef",
+              "surface-container-highest": "#dde4e5",
+              "on-tertiary-fixed": "#383c55",
+              "surface-container": "#ebeeef",
+              "primary-fixed-dim": "#b8d7ff",
+              "primary-dim": "#005590",
+              "on-error": "#fff7f6",
+              "surface-variant": "#dde4e5",
+              "on-secondary": "#f4faff",
+              "on-surface-variant": "#5a6061",
+              "background": "#f9f9f9",
+              "tertiary-container": "#dadefe",
+              "tertiary-dim": "#4d526c",
+              "surface-tint": "#0061a4",
+              "on-tertiary-container": "#4a4f69",
+              "on-error-container": "#752121",
+              "secondary-fixed-dim": "#c8d6e1",
+              "on-secondary-fixed-variant": "#4f5d67",
+              "surface-bright": "#f9f9f9",
+              "surface-dim": "#d4dbdd",
+              "outline-variant": "#adb3b4",
+              "on-background": "#2d3435",
+              "on-secondary-container": "#46545d",
+              "primary-container": "#d1e4ff",
+              "inverse-surface": "#0c0f0f",
+              "tertiary": "#595e78",
+              "secondary-container": "#d6e5ef",
+              "secondary": "#53616a",
+              "surface": "#f9f9f9",
+              "surface-container-low": "#f2f4f4",
+              "on-tertiary-fixed-variant": "#545873",
+              "tertiary-fixed": "#dadefe",
+              "surface-container-high": "#e4e9ea",
+              "inverse-on-surface": "#9c9d9d",
+              "primary": "#0061a4",
+              "error-dim": "#4e0309",
+              "error": "#9f403d",
+              "on-primary-container": "#00548f",
+              "inverse-primary": "#2498f5",
+              "surface-container-lowest": "#ffffff",
+              "on-primary": "#f5f8ff",
+              "on-tertiary": "#faf8ff",
+              "error-container": "#fe8983",
+              "on-primary-fixed-variant": "#005e9f",
+              "secondary-fixed": "#d6e5ef"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .radial-progress-container {
+            background: radial-gradient(circle at center, #ffffff 0%, #f9f9f9 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 h-16 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm shadow-blue-900/5">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-blue-50 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-blue-700" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-extrabold text-blue-700 tracking-tighter text-xl">Aetheris Clinical</h1>
+</div>
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center border-2 border-surface overflow-hidden">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="portrait of a professional healthcare specialist in a modern clinical setting with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWe0eGLl0MPQsyC0Madi_rQvDpHlfomHxkhevN46EB5UJ9dFe5ZlYZIPtr3l_A730zZOGL0ymxP1ktB9A1GnyStzErBENc8-pD7FzOKdBcS2lSKrQ1j49BgeR_TBcpZTQQOxm9bOJ8FuA2TSfIHE3ydZmLToBy5s4d3geUMhKPgdniF1aE-eFOIE_d2DAPTlTnwAX_dRPoMqq7rETC8CzYo3i9-X0svHfqvIpPyDuW5zgLx2LYGylRe_tXR4Dmule6mJEn65riT_7x"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto min-h-screen">
+<!-- Header Section -->
+<div class="mb-10">
+<span class="font-label text-primary font-semibold tracking-widest text-[10px] uppercase mb-2 block">Diagnostic Verification</span>
+<h2 class="font-headline text-4xl font-extrabold tracking-tight text-on-surface mb-2">Confidence Score</h2>
+<p class="text-on-surface-variant font-body">Deep neural network analysis of pattern recognition markers.</p>
+</div>
+<!-- Main Score Visual - Asymmetric Bento Style -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-8">
+<div class="md:col-span-12 bg-surface-container-lowest rounded-xl p-10 flex flex-col items-center justify-center relative overflow-hidden shadow-sm">
+<!-- Decorative Glow -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<!-- Circular Progress -->
+<div class="relative w-64 h-64 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-surface-container-low" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-primary" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-dasharray="691" stroke-dashoffset="55.28" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-headline text-6xl font-extrabold tracking-tighter text-primary">92%</span>
+<span class="font-label text-sm font-bold uppercase tracking-widest text-on-surface-variant">Confidence</span>
+</div>
+</div>
+<div class="mt-8 flex items-center gap-2 bg-primary-container/30 px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-on-primary-container font-semibold text-sm">High Certainty Index</span>
+</div>
+</div>
+</div>
+<!-- Legend & Interpretation Guide -->
+<section class="mb-10">
+<h3 class="font-headline text-xl font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="segment">segment</span>
+                Interpretation guide
+            </h3>
+<div class="space-y-4">
+<!-- Level 1 -->
+<div class="bg-surface-container-low rounded-xl p-5 flex items-center gap-5 transition-colors hover:bg-surface-container">
+<div class="w-3 h-12 bg-primary rounded-full"></div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-bold text-on-surface">Strong prediction</span>
+<span class="text-xs font-bold text-primary bg-primary-container px-2 py-0.5 rounded-md">&gt;85%</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">High certainty markers identified. Clinical correlation recommended for protocol initiation.</p>
+</div>
+</div>
+<!-- Level 2 -->
+<div class="bg-surface-container-low rounded-xl p-5 flex items-center gap-5 opacity-80">
+<div class="w-3 h-12 bg-secondary-dim rounded-full"></div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-bold text-on-surface">Requires secondary confirmation</span>
+<span class="text-xs font-bold text-on-secondary-container bg-secondary-container px-2 py-0.5 rounded-md">60-85%</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Ambiguous patterns detected. Additional imaging or biopsy validation is advised.</p>
+</div>
+</div>
+<!-- Level 3 -->
+<div class="bg-surface-container-low rounded-xl p-5 flex items-center gap-5 opacity-60">
+<div class="w-3 h-12 bg-error-container rounded-full"></div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-bold text-on-surface">Insufficient pattern clarity</span>
+<span class="text-xs font-bold text-on-error-container bg-error/10 px-2 py-0.5 rounded-md">&lt;60%</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Low signal-to-noise ratio. Rescan or provide additional patient history data.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Dataset Reference Card -->
+<div class="bg-primary text-on-primary rounded-xl p-8 mb-10 shadow-lg relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-9xl" data-icon="database">database</span>
+</div>
+<div class="relative z-10">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-lg bg-white/20 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+</div>
+<h4 class="font-headline text-lg font-bold">Dataset Reference</h4>
+</div>
+<p class="text-on-primary/80 leading-relaxed mb-6">
+                    This score is calculated against <strong class="text-white">1.2M validated clinical records</strong> curated from the Global Oncology Research Network (GORN) and verified by board-certified radiologists.
+                </p>
+<div class="flex items-center gap-4 text-xs font-semibold tracking-widest uppercase opacity-70">
+<span>V.2.4.0 Engine</span>
+<span class="w-1 h-1 bg-white rounded-full"></span>
+<span>Last Synced: Today</span>
+</div>
+</div>
+</div>
+<!-- Primary CTA -->
+<button class="w-full bg-primary text-on-primary font-headline font-bold py-5 rounded-xl text-lg flex items-center justify-center gap-3 hover:bg-primary-dim transition-all active:scale-95 duration-200 shadow-xl shadow-primary/20">
+            Proceed to Analysis
+            <span class="material-symbols-outlined" data-icon="trending_flat">trending_flat</span>
+</button>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl rounded-t-[24px] z-50 shadow-[0_-8px_24px_rgba(0,0,0,0.04)] border-t border-slate-100">
+<!-- Scan Tab -->
+<button class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-blue-600 transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="upload_file">upload_file</span>
+<span class="font-['Manrope'] text-[11px] font-semibold uppercase tracking-wider">Scan</span>
+</button>
+<!-- Results Tab (Active) -->
+<button class="flex flex-col items-center justify-center bg-blue-50 text-blue-700 rounded-2xl px-5 py-2 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="biotech" style="font-variation-settings: 'FILL' 1;">biotech</span>
+<span class="font-['Manrope'] text-[11px] font-semibold uppercase tracking-wider">Results</span>
+</button>
+<!-- Analysis Tab -->
+<button class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-blue-600 transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="analytics">analytics</span>
+<span class="font-['Manrope'] text-[11px] font-semibold uppercase tracking-wider">Analysis</span>
+</button>
+</nav>
+</body></html>

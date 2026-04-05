@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Clinical Analysis - Aetheris AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed-dim": "#b8d7ff",
+              "on-secondary-fixed": "#33414a",
+              "on-primary-container": "#00548f",
+              "surface-container-low": "#f2f4f4",
+              "background": "#f9f9f9",
+              "error": "#9f403d",
+              "secondary-dim": "#47555e",
+              "surface-container-high": "#e4e9ea",
+              "on-background": "#2d3435",
+              "on-error": "#fff7f6",
+              "inverse-on-surface": "#9c9d9d",
+              "outline-variant": "#adb3b4",
+              "on-secondary": "#f4faff",
+              "surface-container": "#ebeeef",
+              "surface-bright": "#f9f9f9",
+              "primary-fixed": "#d1e4ff",
+              "error-container": "#fe8983",
+              "tertiary-dim": "#4d526c",
+              "surface-tint": "#0061a4",
+              "on-secondary-fixed-variant": "#4f5d67",
+              "surface-dim": "#d4dbdd",
+              "on-surface": "#2d3435",
+              "surface-container-highest": "#dde4e5",
+              "secondary-fixed": "#d6e5ef",
+              "on-tertiary-fixed": "#383c55",
+              "primary-container": "#d1e4ff",
+              "outline": "#757c7d",
+              "on-tertiary-container": "#4a4f69",
+              "secondary-container": "#d6e5ef",
+              "tertiary": "#595e78",
+              "tertiary-container": "#dadefe",
+              "surface-variant": "#dde4e5",
+              "secondary-fixed-dim": "#c8d6e1",
+              "primary": "#0061a4",
+              "error-dim": "#4e0309",
+              "secondary": "#53616a",
+              "inverse-primary": "#2498f5",
+              "on-secondary-container": "#46545d",
+              "on-surface-variant": "#5a6061",
+              "primary-dim": "#005590",
+              "on-tertiary-fixed-variant": "#545873",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed-variant": "#005e9f",
+              "surface": "#f9f9f9",
+              "inverse-surface": "#0c0f0f",
+              "tertiary-fixed-dim": "#ccd0ef",
+              "on-tertiary": "#faf8ff",
+              "on-primary": "#f5f8ff",
+              "on-error-container": "#752121",
+              "on-primary-fixed": "#004171",
+              "tertiary-fixed": "#dadefe"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "2xl": "2rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Top Navigation Bar (Fixed) -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-md flex items-center justify-between px-6 h-16 w-full shadow-none tonal-shift bg-slate-100/50 dark:bg-slate-800/50">
+<div class="flex items-center gap-4">
+<button class="text-blue-700 dark:text-blue-400 hover:bg-blue-50/50 transition-colors p-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline font-bold tracking-tight text-xl text-blue-700 dark:text-blue-400">Clinical Analysis</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-9 h-9 rounded-full bg-primary-container overflow-hidden">
+<img alt="Doctor profile" class="w-full h-full object-cover" data-alt="Professional profile photo of a medical doctor in a white coat with a friendly smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6dD63XUcuncGHIwu1rbzHXiKJyJ76ticOIQT9APlC2BPa04nCxS_6aWNHWnTktwpSMMPlvoVyvnq2KT_0ohlgJTscdZbVpSSPr3DpaqooWc3cA49Wf3fmNFCEOF-7oFfIjK4JoJbB6L1Mzxr5zp2fTIJDtiU5w28XGDix2y68MTS41nkZ16IlT8BXpayTl5owr_QN66gTkCOHmAMLUKhZw9QAsJnIo2a3skXD1HOUDgbCgzQtLc_Zw4SCcyL_VYr1-7GOg_KuVHKK"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Hero Header Section -->
+<section class="mb-10 pl-2">
+<div class="inline-flex items-center px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-semibold mb-4 tracking-wide uppercase">
+                Active Session • Ref: AI-9942
+            </div>
+<h2 class="font-headline text-4xl font-extrabold text-on-surface tracking-tight leading-none mb-2">Neural Pathway Analysis</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl font-light">Comprehensive volumetric scan for deep-tissue structural integrity assessment using Neural-Link Core 4.0.</p>
+</section>
+<!-- Main Content Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Brain Scan Visualization (Primary Layer) -->
+<div class="md:col-span-8 space-y-8">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-none relative group border-outline-variant/15 border-[1px]">
+<div class="absolute top-6 left-6 z-10 flex gap-2">
+<span class="bg-primary/90 text-on-primary px-3 py-1 rounded-lg text-sm font-bold flex items-center gap-1 shadow-lg">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                            98.2% Confidence
+                        </span>
+</div>
+<div class="aspect-video w-full bg-inverse-surface relative overflow-hidden">
+<img alt="Brain MRI Scan" class="w-full h-full object-cover opacity-80" data-alt="A high-resolution axial brain MRI scan with deep blue and white contrast showing intricate neural structures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9tczY0E9IOvIxqPXbT_VmRObJ2UZBUxa4DFGp6nQSOJFaOntHBXO6k4qLczuptBNvISWAkN2RE25piVHOoPlZvT5AZ_CRiqZ0BDhuNLMCwLERx7fNPs560C8RLUTfvedvKKDZ-DiZXB1drtttOAye2gLZkHrfUFDLDfl2wb1rZRC-XiHAgJSuAnZ9qC9ienaFzkJPyO60ZT_a3a-F4sU8aW-yD-tTOaked18ssPVKLV_IeRd9LrMkoo4CvF3ihRgO0Ew5W8V-mpJn"/>
+<!-- AI Overlay: Bounding Boxes -->
+<div class="absolute inset-0 pointer-events-none">
+<div class="absolute top-1/4 left-1/3 w-32 h-32 border-2 border-primary-fixed-dim/60 rounded-xl bg-primary/10 backdrop-blur-[2px]">
+<div class="absolute -top-6 left-0 text-[10px] font-mono text-primary-fixed-dim bg-primary/40 px-2 py-0.5 rounded">A-01: CALCIFICATION</div>
+</div>
+<div class="absolute bottom-1/3 right-1/4 w-24 h-40 border-2 border-error-container/60 rounded-xl bg-error/10 backdrop-blur-[2px]">
+<div class="absolute -top-6 left-0 text-[10px] font-mono text-error-container bg-error/40 px-2 py-0.5 rounded">A-02: VASCULAR FLOW</div>
+</div>
+</div>
+</div>
+<!-- Technical Meta Bar -->
+<div class="p-6 bg-surface-container-low flex flex-wrap justify-between items-center gap-6">
+<div class="flex gap-8">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-outline font-bold">Voxel Density</span>
+<span class="text-xl font-headline font-bold text-on-surface">1.2M+</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-outline font-bold">Training Set</span>
+<span class="text-xl font-headline font-bold text-on-surface">450k</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-outline font-bold">Latency</span>
+<span class="text-xl font-headline font-bold text-on-surface">0.4s</span>
+</div>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-semibold hover:bg-primary-dim transition-all shadow-none">
+                            Generate Full Report
+                        </button>
+</div>
+</div>
+<!-- Anomalies List -->
+<div class="bg-surface-container-low p-8 rounded-xl">
+<h3 class="font-headline text-2xl font-bold mb-6 flex items-center gap-2">
+                        Detected Anomalies
+                        <span class="text-sm font-normal text-outline bg-surface-container-high px-2 py-0.5 rounded-full whitespace-nowrap">3 findings</span>
+</h3>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest p-5 rounded-lg flex items-center justify-between border-l-4 border-primary">
+<div class="flex items-center gap-4">
+<div class="bg-primary-container/30 p-3 rounded-xl">
+<span class="material-symbols-outlined text-primary" data-icon="opacity">opacity</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Calcification</h4>
+<p class="text-sm text-on-surface-variant">Trace deposits detected in hippocampal region.</p>
+</div>
+</div>
+<span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-secondary-container text-on-secondary-container">Low Priority</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-lg flex items-center justify-between border-l-4 border-error">
+<div class="flex items-center gap-4">
+<div class="bg-error-container/20 p-3 rounded-xl">
+<span class="material-symbols-outlined text-error" data-icon="warning">warning</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Margins</h4>
+<p class="text-sm text-on-surface-variant">Irregular cortex definitions in temporal lobe.</p>
+</div>
+</div>
+<span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-error-container text-on-error-container">Critical</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-lg flex items-center justify-between border-l-4 border-tertiary">
+<div class="flex items-center gap-4">
+<div class="bg-tertiary-container/30 p-3 rounded-xl">
+<span class="material-symbols-outlined text-tertiary" data-icon="hub">hub</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Vascular Integrity</h4>
+<p class="text-sm text-on-surface-variant">Minor restriction in peripheral capillaries.</p>
+</div>
+</div>
+<span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-tertiary-container text-on-tertiary-container">Moderate</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sidebar Context Elements -->
+<div class="md:col-span-4 space-y-8">
+<!-- Density Assessment Chart -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border-outline-variant/15 border-[1px]">
+<h3 class="font-headline text-lg font-bold mb-8 text-center uppercase tracking-widest text-outline">Density Assessment</h3>
+<div class="relative w-48 h-48 mx-auto flex items-center justify-center">
+<svg class="w-full h-full -rotate-90">
+<circle class="text-surface-container-high" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-primary" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-dasharray="553" stroke-dashoffset="193" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-5xl font-headline font-extrabold text-on-surface">65%</span>
+<span class="text-xs font-bold uppercase tracking-tighter text-outline">Optimal Scale</span>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-surface-container-high text-center">
+<p class="text-sm text-on-surface-variant leading-relaxed">The current tissue density falls within the 82nd percentile of age-matched controls.</p>
+</div>
+</div>
+<!-- Patient Profile Card -->
+<div class="bg-primary-container p-6 rounded-xl relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 opacity-10 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-[120px]" data-icon="person">person</span>
+</div>
+<div class="relative z-10">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-primary-container/60 block mb-4">Patient Information</span>
+<div class="flex items-center gap-4 mb-6">
+<div class="w-14 h-14 rounded-full border-2 border-white/40 overflow-hidden">
+<img alt="Eleanor Vance" class="w-full h-full object-cover" data-alt="Portrait of an elderly woman with silver hair and a serene expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkBjQksu4Z9icYQn3fVMstkzkIynBV6dkQQ6yr_RFajfu1E7Alrro1cMX0vAE3xIdZIChv3lPYyV6wzHL34KDU4eZBwtx8VR4eNiUcZV9sUdLtbZT1sIK8rkVZCFQqIBwfVa_tnN_jYw2kTQNJY63Ui7F0QHxe2GX7wzuV2fzPOFi8sDLgd8SaddeI17oOBJJWOhRB-1jRa41d1Sru6Zeq7rjhsWEjjHUqXFpBYtZWb5o4bf_1PtSb4jBcI_2Y95ZGSNYeCs7nexTw"/>
+</div>
+<div>
+<h4 class="font-headline text-xl font-extrabold text-on-primary-container">Eleanor Vance</h4>
+<p class="text-sm text-on-primary-container/80">ID: #PX-22019 • 74 yrs</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white/40 backdrop-blur-sm p-3 rounded-lg">
+<span class="text-[9px] uppercase font-bold text-on-primary-container/60 block">Blood Type</span>
+<span class="font-bold text-on-primary-container">A Positive</span>
+</div>
+<div class="bg-white/40 backdrop-blur-sm p-3 rounded-lg">
+<span class="text-[9px] uppercase font-bold text-on-primary-container/60 block">Status</span>
+<span class="font-bold text-on-primary-container">Observation</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Clinical Action Button -->
+<button class="w-full py-4 rounded-xl bg-inverse-surface text-background font-bold tracking-wide flex items-center justify-center gap-3 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+                    Transmit to Specialist
+                </button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl z-50 rounded-t-3xl shadow-[0_-8px_24px_rgba(0,0,0,0.04)] tonal-shift-top no-border">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-1.5 hover:bg-slate-100/50 dark:hover:bg-slate-800/50 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="qr_code_scanner">qr_code_scanner</span>
+<span class="font-['Inter'] font-medium text-[11px]">Scan</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-1.5 hover:bg-slate-100/50 dark:hover:bg-slate-800/50 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="Assignment">assignment</span>
+<span class="font-['Inter'] font-medium text-[11px]">Results</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-100 rounded-2xl px-5 py-1.5 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-['Inter'] font-medium text-[11px]">Analysis</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aetheris Clinical - Upload Medical Scan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface": "#2d3435",
+              "on-secondary-fixed": "#33414a",
+              "primary-fixed": "#d1e4ff",
+              "outline": "#757c7d",
+              "secondary-dim": "#47555e",
+              "on-primary-fixed": "#004171",
+              "tertiary-fixed-dim": "#ccd0ef",
+              "surface-container-highest": "#dde4e5",
+              "on-tertiary-fixed": "#383c55",
+              "surface-container": "#ebeeef",
+              "primary-fixed-dim": "#b8d7ff",
+              "primary-dim": "#005590",
+              "on-error": "#fff7f6",
+              "surface-variant": "#dde4e5",
+              "on-secondary": "#f4faff",
+              "on-surface-variant": "#5a6061",
+              "background": "#f9f9f9",
+              "tertiary-container": "#dadefe",
+              "tertiary-dim": "#4d526c",
+              "surface-tint": "#0061a4",
+              "on-tertiary-container": "#4a4f69",
+              "on-error-container": "#752121",
+              "secondary-fixed-dim": "#c8d6e1",
+              "on-secondary-fixed-variant": "#4f5d67",
+              "surface-bright": "#f9f9f9",
+              "surface-dim": "#d4dbdd",
+              "outline-variant": "#adb3b4",
+              "on-background": "#2d3435",
+              "on-secondary-container": "#46545d",
+              "primary-container": "#d1e4ff",
+              "inverse-surface": "#0c0f0f",
+              "tertiary": "#595e78",
+              "secondary-container": "#d6e5ef",
+              "secondary": "#53616a",
+              "surface": "#f9f9f9",
+              "surface-container-low": "#f2f4f4",
+              "on-tertiary-fixed-variant": "#545873",
+              "tertiary-fixed": "#dadefe",
+              "surface-container-high": "#e4e9ea",
+              "inverse-on-surface": "#9c9d9d",
+              "primary": "#0061a4",
+              "error-dim": "#4e0309",
+              "error": "#9f403d",
+              "on-primary-container": "#00548f",
+              "inverse-primary": "#2498f5",
+              "surface-container-lowest": "#ffffff",
+              "on-primary": "#f5f8ff",
+              "on-tertiary": "#faf8ff",
+              "error-container": "#fe8983",
+              "on-primary-fixed-variant": "#005e9f",
+              "secondary-fixed": "#d6e5ef"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f9f9f9;
+        color: #2d3435;
+      }
+      .glass-effect {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 h-16 w-full bg-slate-50/80 backdrop-blur-md shadow-sm shadow-blue-900/5">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 p-2 rounded-full hover:bg-blue-50 transition-colors text-blue-700">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-extrabold text-blue-700 tracking-tighter text-xl">Aetheris Clinical</h1>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="professional portrait of a female medical specialist in a white coat with a clinical neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpZ4u3OgphejGuW05JGcg1YYFjNUNe5DvuouzIOL2ucRfhoavCApZgCgMTJmvcewGsRABoa1fdOxp-B29dNvk3BeQRBHo1OEjOaqnE4cmXRo08-MwDILAo6AgwSCAMhzxesJkzgkIGlCcGfprdJe3w2fA3FTBKFV611YAl-T33h3Q1x_ZczbBaR2zUmz2U0lroAgzOH3bmFFA4LjUPQ7J4rjGRw2UTf4jOAldDOSvolmE2f3-5sGcBJm3FqYPc5fwWTf58XBe6mJsM"/>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-5xl mx-auto">
+<!-- Asymmetrical Hero Header -->
+<section class="mb-12 md:pl-8">
+<h2 class="font-['Manrope'] text-4xl font-extrabold tracking-tight text-on-surface mb-2">Upload Medical Scan</h2>
+<p class="text-on-surface-variant font-body text-lg max-w-xl">
+                Advanced neural analysis for clinical decision support. Upload high-resolution scans for immediate diagnostic insight.
+            </p>
+</section>
+<!-- Bento Layout for Upload & Preview -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Upload Area (Left Column) -->
+<div class="md:col-span-7 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-[24px] p-10 flex flex-col items-center justify-center border-2 border-dashed border-primary-container hover:bg-primary-container/10 transition-colors duration-300 group cursor-pointer shadow-sm">
+<div class="w-20 h-20 bg-primary-container rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary text-4xl">upload_file</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-2">Drag and drop files here</h3>
+<p class="text-on-surface-variant text-sm mb-8">Support for MRI, CT scan, or X-ray image</p>
+<button class="bg-primary text-on-primary font-semibold px-8 py-3 rounded-full hover:bg-primary-dim transition-all active:scale-95">
+                        Browse Files
+                    </button>
+<div class="mt-10 flex gap-6">
+<div class="flex flex-col items-center opacity-60">
+<span class="material-symbols-outlined text-secondary">picture_as_pdf</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1">PDF</span>
+</div>
+<div class="flex flex-col items-center opacity-60">
+<span class="material-symbols-outlined text-secondary">image</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1">JPG</span>
+</div>
+<div class="flex flex-col items-center opacity-60">
+<span class="material-symbols-outlined text-secondary">featured_play_list</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1">DICOM</span>
+</div>
+</div>
+</div>
+<!-- Feature/Illustration Card -->
+<div class="bg-gradient-to-br from-primary-container/40 to-tertiary-container/30 rounded-[24px] p-8 flex items-center gap-6">
+<div class="flex-1">
+<h4 class="font-headline font-bold text-on-primary-container mb-2">Clinical AI Engine</h4>
+<p class="text-on-secondary-container text-sm leading-relaxed">
+                            Our proprietary neural networks detect anomalies with 99.4% precision compared to traditional methods.
+                        </p>
+</div>
+<div class="w-24 h-24 flex-shrink-0 bg-white/40 rounded-2xl flex items-center justify-center glass-effect">
+<span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings: 'FILL' 1;">biotech</span>
+</div>
+</div>
+</div>
+<!-- Preview Area (Right Column) -->
+<div class="md:col-span-5">
+<div class="bg-surface-container-low rounded-[24px] overflow-hidden flex flex-col h-full">
+<div class="p-6 border-b border-white/50">
+<div class="flex justify-between items-center">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Live Preview</span>
+<span class="bg-primary-container text-primary text-[10px] font-extrabold px-2 py-1 rounded-md uppercase">Processing</span>
+</div>
+</div>
+<div class="flex-1 relative p-4">
+<div class="rounded-xl overflow-hidden shadow-inner h-full bg-black flex items-center justify-center">
+<img alt="Brain MRI preview" class="w-full h-full object-cover opacity-80 mix-blend-screen" data-alt="monochrome brain MRI scan showing detailed cerebral structures in high contrast medical imaging style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqDmGnJbY9Ql585nCjZ15vGQnn1QS5z9Z5sUUUaDz-8801EypU-313tZ8UJ7CMhWem6b--_aYwT8uEOBN_B2Xwk5kxgJWoWJvQqq6FCCzuCq2xCI2aKO1pSM455tBomaRDwBS2kdm3lT1x4opT62AzOfTAHTSe8sV8WD3nCmUdiqJNSXkb0ykubeLW6eN_oilLOcZnr4vQBe9AspX_Mh7KscF1-adBcw4LO5gXoqy6Mq0oNAnU21Vx0MVQJonJvGN2c1HoX9YlLSyj"/>
+<!-- AI Scanning Overlay Effect -->
+<div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-50 blur-sm"></div>
+<div class="absolute inset-x-0 bottom-1/4 h-px bg-primary/30"></div>
+<div class="absolute inset-y-0 left-1/3 w-px bg-primary/20"></div>
+</div>
+<!-- Floating Data Points -->
+<div class="absolute top-8 right-8 bg-white/10 backdrop-blur-md p-2 rounded-lg border border-white/20 text-[10px] text-white">
+                            DIM: 512x512<br/>T1-WEIGHTED
+                        </div>
+</div>
+<div class="p-6 mt-auto">
+<button class="w-full bg-primary text-on-primary font-bold py-4 rounded-2xl flex items-center justify-center gap-3 shadow-lg shadow-primary/20 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined">analytics</span>
+                            Analyze Image
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 backdrop-blur-xl rounded-t-[24px] z-50 shadow-[0_-8px_24px_rgba(0,0,0,0.04)] border-t border-slate-100">
+<!-- Scan Tab (Active) -->
+<a class="flex flex-col items-center justify-center bg-blue-50 text-blue-700 rounded-2xl px-5 py-2 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">upload_file</span>
+<span class="font-['Manrope'] text-[11px] font-semibold uppercase tracking-wider mt-1">Scan</span>
+</a>
+<!-- Results Tab -->
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-blue-600 transition-colors" href="#">
+<span class="material-symbols-outlined">biotech</span>
+<span class="font-['Manrope'] text-[11px] font-semibold uppercase tracking-wider mt-1">Results</span>
+</a>
+<!-- Analysis Tab -->
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-blue-600 transition-colors" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-['Manrope'] text-[11px] font-semibold uppercase tracking-wider mt-1">Analysis</span>
+</a>
+</nav>
+</body></html>
